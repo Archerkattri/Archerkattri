@@ -1,7 +1,7 @@
 {
-  "comfy_downloads": 7339,
+  "comfy_downloads": 7341,
   "comfy_nodes": 3,
-  "commits": 3944,
+  "commits": 3945,
   "followers": 8,
   "huggingface_30d": 364,
   "huggingface_all": 1175,
@@ -60,5 +60,5 @@
   ],
   "stars": 108,
   "zenodo_downloads": 124,
-  "zenodo_views": 937
+  "zenodo_views": 941
 }
