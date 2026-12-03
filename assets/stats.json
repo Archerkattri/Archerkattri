@@ -1,21 +1,21 @@
 {
-  "comfy_downloads": 7386,
+  "comfy_downloads": 7407,
   "comfy_nodes": 3,
-  "commits": 4050,
+  "commits": 4065,
   "followers": 8,
-  "huggingface_30d": 366,
-  "huggingface_all": 1187,
+  "huggingface_30d": 368,
+  "huggingface_all": 1194,
   "huggingface_assets": 4,
   "languages": [
     {
       "color": "#3572A5",
       "name": "Python",
-      "pct": 51.5
+      "pct": 51.3
     },
     {
       "color": "#dea584",
       "name": "Rust",
-      "pct": 23.5
+      "pct": 23.8
     },
     {
       "color": "#f1e05a",
@@ -41,24 +41,24 @@
   "mcp_listings": 3,
   "name": "Krishi Attri",
   "prs": 164,
-  "pypi_all": 36183,
+  "pypi_all": 36300,
   "pypi_packages": 8,
   "pypi_projects": {
-    "actionshift": 1826,
-    "aura-splat": 1496,
-    "certflow": 3154,
-    "hicache-pp": 9039,
-    "mathlas-mcp": 9620,
-    "splatreg": 7432,
+    "actionshift": 1859,
+    "aura-splat": 1505,
+    "certflow": 3170,
+    "hicache-pp": 9077,
+    "mathlas-mcp": 9640,
+    "splatreg": 7433,
     "stepback": 2413,
     "toothprint": 1203
   },
-  "release_downloads": 985,
+  "release_downloads": 1013,
   "repos": 42,
   "stale_sources": [
     "MCP"
   ],
-  "stars": 108,
+  "stars": 109,
   "zenodo_downloads": 126,
-  "zenodo_views": 961
+  "zenodo_views": 963
 }
