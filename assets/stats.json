@@ -1,10 +1,10 @@
 {
-  "comfy_downloads": 7516,
+  "comfy_downloads": 7531,
   "comfy_nodes": 3,
-  "commits": 4097,
+  "commits": 4098,
   "followers": 8,
-  "huggingface_30d": 377,
-  "huggingface_all": 1229,
+  "huggingface_30d": 376,
+  "huggingface_all": 1237,
   "huggingface_assets": 4,
   "languages": [
     {
@@ -60,5 +60,5 @@
   ],
   "stars": 110,
   "zenodo_downloads": 128,
-  "zenodo_views": 1007
+  "zenodo_views": 1014
 }
