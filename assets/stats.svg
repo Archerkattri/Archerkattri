@@ -7,7 +7,7 @@
 <text x="84.9" y="74" text-anchor="middle" font-family="ui-sans-serif,system-ui,-apple-system,sans-serif" font-size="22" font-weight="700" fill="#3ebfc6">111</text><text x="84.9" y="92" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#8a93a0">Stars</text>
 <text x="206.6" y="74" text-anchor="middle" font-family="ui-sans-serif,system-ui,-apple-system,sans-serif" font-size="22" font-weight="700" fill="#3ebfc6">13</text><text x="206.6" y="92" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#8a93a0">Forks</text>
 <line x1="145.7" y1="52" x2="145.7" y2="96" stroke="#1b1e24" stroke-width="1"/>
-<text x="328.3" y="74" text-anchor="middle" font-family="ui-sans-serif,system-ui,-apple-system,sans-serif" font-size="22" font-weight="700" fill="#3ebfc6">4,135</text><text x="328.3" y="92" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#8a93a0">Commits</text>
+<text x="328.3" y="74" text-anchor="middle" font-family="ui-sans-serif,system-ui,-apple-system,sans-serif" font-size="22" font-weight="700" fill="#3ebfc6">4,145</text><text x="328.3" y="92" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#8a93a0">Commits</text>
 <line x1="267.4" y1="52" x2="267.4" y2="96" stroke="#1b1e24" stroke-width="1"/>
 <text x="450.0" y="74" text-anchor="middle" font-family="ui-sans-serif,system-ui,-apple-system,sans-serif" font-size="22" font-weight="700" fill="#3ebfc6">170</text><text x="450.0" y="92" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#8a93a0">PRs</text>
 <line x1="389.1" y1="52" x2="389.1" y2="96" stroke="#1b1e24" stroke-width="1"/>
@@ -15,18 +15,18 @@
 <line x1="510.9" y1="52" x2="510.9" y2="96" stroke="#1b1e24" stroke-width="1"/>
 <text x="693.4" y="74" text-anchor="middle" font-family="ui-sans-serif,system-ui,-apple-system,sans-serif" font-size="22" font-weight="700" fill="#3ebfc6">8</text><text x="693.4" y="92" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#8a93a0">Followers</text>
 <line x1="632.6" y1="52" x2="632.6" y2="96" stroke="#1b1e24" stroke-width="1"/>
-<text x="815.1" y="74" text-anchor="middle" font-family="ui-sans-serif,system-ui,-apple-system,sans-serif" font-size="22" font-weight="700" fill="#3ebfc6">1,466</text><text x="815.1" y="92" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#8a93a0">Releases</text>
+<text x="815.1" y="74" text-anchor="middle" font-family="ui-sans-serif,system-ui,-apple-system,sans-serif" font-size="22" font-weight="700" fill="#3ebfc6">1,575</text><text x="815.1" y="92" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#8a93a0">Releases</text>
 <line x1="754.3" y1="52" x2="754.3" y2="96" stroke="#1b1e24" stroke-width="1"/>
 <line x1="24" y1="106" x2="876" y2="106" stroke="#1b1e24" stroke-width="1"/>
-<text x="24" y="124" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#8a93a0">PyPI <tspan fill="#E9E4D6" font-weight="600">38,079</tspan> (8 pkgs)  &#183;  Comfy <tspan fill="#E9E4D6" font-weight="600">7,572</tspan> (3 nodes)  &#183;  HF <tspan fill="#E9E4D6" font-weight="600">1,253</tspan> (378/30d)  &#183;  Zenodo <tspan fill="#E9E4D6" font-weight="600">136</tspan>  &#183;  MCP <tspan fill="#E9E4D6" font-weight="600">3</tspan> dirs</text>
+<text x="24" y="124" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#8a93a0">PyPI <tspan fill="#E9E4D6" font-weight="600">38,079</tspan> (8 pkgs)  &#183;  Comfy <tspan fill="#E9E4D6" font-weight="600">7,573</tspan> (3 nodes)  &#183;  HF <tspan fill="#E9E4D6" font-weight="600">1,253</tspan> (378/30d)  &#183;  Zenodo <tspan fill="#E9E4D6" font-weight="600">136</tspan>  &#183;  MCP <tspan fill="#E9E4D6" font-weight="600">3</tspan> dirs</text>
 <rect x="24" y="136" width="852" height="6" rx="3" fill="#1b1e24"/>
-<rect x="24.0" y="136" width="462.0" height="6" fill="#3572A5"/>
-<rect x="486.0" y="136" width="215.3" height="6" fill="#dea584"/>
-<rect x="701.3" y="136" width="72.1" height="6" fill="#f1e05a"/>
-<rect x="773.3" y="136" width="66.6" height="6" fill="#DA5B0B"/>
-<rect x="840.0" y="136" width="18.9" height="6" fill="#f34b7d"/>
+<rect x="24.0" y="136" width="461.6" height="6" fill="#3572A5"/>
+<rect x="485.6" y="136" width="215.5" height="6" fill="#dea584"/>
+<rect x="701.1" y="136" width="72.1" height="6" fill="#f1e05a"/>
+<rect x="773.2" y="136" width="66.7" height="6" fill="#DA5B0B"/>
+<rect x="839.9" y="136" width="18.9" height="6" fill="#f34b7d"/>
 <rect x="858.9" y="136" width="17.1" height="6" fill="#b07219"/>
-<circle cx="27.5" cy="152.5" r="3.5" fill="#3572A5"/><text x="35.0" y="156" font-family="ui-monospace,Menlo,monospace" font-size="10" fill="#c9d1d9">Python 51.3%</text>
+<circle cx="27.5" cy="152.5" r="3.5" fill="#3572A5"/><text x="35.0" y="156" font-family="ui-monospace,Menlo,monospace" font-size="10" fill="#c9d1d9">Python 51.2%</text>
 <circle cx="116.7" cy="152.5" r="3.5" fill="#dea584"/><text x="124.2" y="156" font-family="ui-monospace,Menlo,monospace" font-size="10" fill="#c9d1d9">Rust 23.9%</text>
 <circle cx="193.7" cy="152.5" r="3.5" fill="#f1e05a"/><text x="201.2" y="156" font-family="ui-monospace,Menlo,monospace" font-size="10" fill="#c9d1d9">JavaScript 8.0%</text>
 <circle cx="301.2" cy="152.5" r="3.5" fill="#DA5B0B"/><text x="308.7" y="156" font-family="ui-monospace,Menlo,monospace" font-size="10" fill="#c9d1d9">Jupyter Notebook 7.4%</text>

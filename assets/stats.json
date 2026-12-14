@@ -1,7 +1,7 @@
 {
-  "comfy_downloads": 7572,
+  "comfy_downloads": 7573,
   "comfy_nodes": 3,
-  "commits": 4135,
+  "commits": 4145,
   "followers": 8,
   "forks": 13,
   "huggingface_30d": 378,
@@ -11,7 +11,7 @@
     {
       "color": "#3572A5",
       "name": "Python",
-      "pct": 51.3
+      "pct": 51.2
     },
     {
       "color": "#dea584",
@@ -54,12 +54,12 @@
     "stepback": 2573,
     "toothprint": 1303
   },
-  "release_downloads": 1466,
+  "release_downloads": 1575,
   "repos": 42,
   "stale_sources": [
     "MCP"
   ],
   "stars": 111,
   "zenodo_downloads": 136,
-  "zenodo_views": 1038
+  "zenodo_views": 1040
 }
