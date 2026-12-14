@@ -1,32 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="854" height="232" viewBox="0 0 854 232" role="img" aria-label="Live GitHub stats for Archerkattri">
-<defs><pattern id="g" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M 34 0 L 0 0 0 34" fill="none" stroke="#1b1e24" stroke-width="1"/></pattern></defs>
-<rect width="854" height="232" rx="14" fill="#0C0D10"/>
-<rect width="854" height="232" rx="14" fill="url(#g)"/>
-<rect x="0.5" y="0.5" width="853" height="231" rx="14" fill="none" stroke="#1b1e24" stroke-width="1"/>
-<text x="28" y="46" font-family="Georgia,serif" font-size="23" font-weight="600" fill="#E9E4D6">Krishi Attri</text><text x="28" y="67" font-family="ui-monospace,Menlo,monospace" font-size="11.5" fill="#8a93a0">LIVE GITHUB STATS · SELF-SYNCED ON GITHUB ACTIONS</text>
-<circle cx="774" cy="42" r="4.5" fill="#3ebfc6"><animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/></circle><circle cx="774" cy="42" r="4.5" fill="none" stroke="#3ebfc6" stroke-width="1.4"><animate attributeName="r" values="4.5;11" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.6;0" dur="1.6s" repeatCount="indefinite"/></circle><text x="826" y="46" text-anchor="end" font-family="ui-monospace,Menlo,monospace" font-size="12" font-weight="600" fill="#3ebfc6">LIVE</text>
-<text x="94.5" y="122" text-anchor="middle" font-family="Georgia,serif" font-size="32" font-weight="700" fill="#3ebfc6">111</text><text x="94.5" y="145" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="11.5" fill="#8a93a0">Stars</text>
-<text x="227.5" y="122" text-anchor="middle" font-family="Georgia,serif" font-size="32" font-weight="700" fill="#3ebfc6">4,124</text><text x="227.5" y="145" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="11.5" fill="#8a93a0">Authored commits</text>
-<line x1="161.0" y1="100" x2="161.0" y2="150" stroke="#1b1e24" stroke-width="1"/>
-<text x="360.5" y="122" text-anchor="middle" font-family="Georgia,serif" font-size="32" font-weight="700" fill="#3ebfc6">170</text><text x="360.5" y="145" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="11.5" fill="#8a93a0">Pull requests</text>
-<line x1="294.0" y1="100" x2="294.0" y2="150" stroke="#1b1e24" stroke-width="1"/>
-<text x="493.5" y="122" text-anchor="middle" font-family="Georgia,serif" font-size="32" font-weight="700" fill="#3ebfc6">42</text><text x="493.5" y="145" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="11.5" fill="#8a93a0">Owned repos</text>
-<line x1="427.0" y1="100" x2="427.0" y2="150" stroke="#1b1e24" stroke-width="1"/>
-<text x="626.5" y="122" text-anchor="middle" font-family="Georgia,serif" font-size="32" font-weight="700" fill="#3ebfc6">8</text><text x="626.5" y="145" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="11.5" fill="#8a93a0">Followers</text>
-<line x1="560.0" y1="100" x2="560.0" y2="150" stroke="#1b1e24" stroke-width="1"/>
-<text x="759.5" y="122" text-anchor="middle" font-family="Georgia,serif" font-size="32" font-weight="700" fill="#3ebfc6">1,144</text><text x="759.5" y="145" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="11.5" fill="#8a93a0">Release downloads</text>
-<line x1="693.0" y1="100" x2="693.0" y2="150" stroke="#1b1e24" stroke-width="1"/>
-<rect x="28" y="172" width="798" height="9" rx="4.5" fill="#1b1e24"/>
-<rect x="28.0" y="172" width="433.2" height="9" fill="#3572A5"/>
-<rect x="461.2" y="172" width="201.0" height="9" fill="#dea584"/>
-<rect x="662.2" y="172" width="67.6" height="9" fill="#f1e05a"/>
-<rect x="729.7" y="172" width="62.5" height="9" fill="#DA5B0B"/>
-<rect x="792.2" y="172" width="17.7" height="9" fill="#f34b7d"/>
-<rect x="810.0" y="172" width="16.0" height="9" fill="#b07219"/>
-<circle cx="32.0" cy="196" r="4" fill="#3572A5"/><text x="41.0" y="200" font-family="ui-monospace,Menlo,monospace" font-size="11" fill="#c9d1d9">Python 51.3%</text>
-<circle cx="129.2" cy="196" r="4" fill="#dea584"/><text x="138.2" y="200" font-family="ui-monospace,Menlo,monospace" font-size="11" fill="#c9d1d9">Rust 23.8%</text>
-<circle cx="213.2" cy="196" r="4" fill="#f1e05a"/><text x="222.2" y="200" font-family="ui-monospace,Menlo,monospace" font-size="11" fill="#c9d1d9">JavaScript 8.0%</text>
-<circle cx="330.2" cy="196" r="4" fill="#DA5B0B"/><text x="339.2" y="200" font-family="ui-monospace,Menlo,monospace" font-size="11" fill="#c9d1d9">Jupyter Notebook 7.4%</text>
-<circle cx="486.8" cy="196" r="4" fill="#f34b7d"/><text x="495.8" y="200" font-family="ui-monospace,Menlo,monospace" font-size="11" fill="#c9d1d9">C++ 2.1%</text>
-<text x="826" y="220" text-anchor="end" font-family="ui-monospace,Menlo,monospace" font-size="10" fill="#8a93a0">auto-synced every ~5 min &#183; GitHub Actions</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="168" viewBox="0 0 900 168" role="img" aria-label="Live GitHub stats for Archerkattri">
+<rect width="900" height="168" rx="10" fill="#0C0D10"/>
+<rect x="0.5" y="0.5" width="899" height="167" rx="10" fill="none" stroke="#1b1e24" stroke-width="1"/>
+<text x="24" y="28" font-family="ui-monospace,Menlo,monospace" font-size="11.5" font-weight="600" fill="#E9E4D6">@Archerkattri</text><text x="122" y="28" font-family="ui-monospace,Menlo,monospace" font-size="11" fill="#8a93a0">&#183; GitHub &amp; Package Stats</text>
+<circle cx="814" cy="24" r="3.5" fill="#3ebfc6"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle><text x="876" y="28" text-anchor="end" font-family="ui-monospace,Menlo,monospace" font-size="10.5" font-weight="600" fill="#3ebfc6">CACHED</text>
+<line x1="24" y1="40" x2="876" y2="40" stroke="#1b1e24" stroke-width="1"/>
+<text x="84.9" y="74" text-anchor="middle" font-family="ui-sans-serif,system-ui,-apple-system,sans-serif" font-size="22" font-weight="700" fill="#3ebfc6">111</text><text x="84.9" y="92" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#8a93a0">Stars</text>
+<text x="206.6" y="74" text-anchor="middle" font-family="ui-sans-serif,system-ui,-apple-system,sans-serif" font-size="22" font-weight="700" fill="#3ebfc6">13</text><text x="206.6" y="92" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#8a93a0">Forks</text>
+<line x1="145.7" y1="52" x2="145.7" y2="96" stroke="#1b1e24" stroke-width="1"/>
+<text x="328.3" y="74" text-anchor="middle" font-family="ui-sans-serif,system-ui,-apple-system,sans-serif" font-size="22" font-weight="700" fill="#3ebfc6">4,135</text><text x="328.3" y="92" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#8a93a0">Commits</text>
+<line x1="267.4" y1="52" x2="267.4" y2="96" stroke="#1b1e24" stroke-width="1"/>
+<text x="450.0" y="74" text-anchor="middle" font-family="ui-sans-serif,system-ui,-apple-system,sans-serif" font-size="22" font-weight="700" fill="#3ebfc6">176</text><text x="450.0" y="92" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#8a93a0">PRs</text>
+<line x1="389.1" y1="52" x2="389.1" y2="96" stroke="#1b1e24" stroke-width="1"/>
+<text x="571.7" y="74" text-anchor="middle" font-family="ui-sans-serif,system-ui,-apple-system,sans-serif" font-size="22" font-weight="700" fill="#3ebfc6">42</text><text x="571.7" y="92" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#8a93a0">Repos</text>
+<line x1="510.9" y1="52" x2="510.9" y2="96" stroke="#1b1e24" stroke-width="1"/>
+<text x="693.4" y="74" text-anchor="middle" font-family="ui-sans-serif,system-ui,-apple-system,sans-serif" font-size="22" font-weight="700" fill="#3ebfc6">8</text><text x="693.4" y="92" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#8a93a0">Followers</text>
+<line x1="632.6" y1="52" x2="632.6" y2="96" stroke="#1b1e24" stroke-width="1"/>
+<text x="815.1" y="74" text-anchor="middle" font-family="ui-sans-serif,system-ui,-apple-system,sans-serif" font-size="22" font-weight="700" fill="#3ebfc6">1,466</text><text x="815.1" y="92" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#8a93a0">Releases</text>
+<line x1="754.3" y1="52" x2="754.3" y2="96" stroke="#1b1e24" stroke-width="1"/>
+<line x1="24" y1="106" x2="876" y2="106" stroke="#1b1e24" stroke-width="1"/>
+<text x="24" y="124" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#8a93a0">PyPI <tspan fill="#E9E4D6" font-weight="600">38,079</tspan> (8 pkgs)  &#183;  Comfy <tspan fill="#E9E4D6" font-weight="600">7,572</tspan> (3 nodes)  &#183;  HF <tspan fill="#E9E4D6" font-weight="600">1,253</tspan> (378/30d)  &#183;  Zenodo <tspan fill="#E9E4D6" font-weight="600">136</tspan>  &#183;  MCP <tspan fill="#E9E4D6" font-weight="600">3</tspan> dirs</text>
+<rect x="24" y="136" width="852" height="6" rx="3" fill="#1b1e24"/>
+<rect x="24.0" y="136" width="462.0" height="6" fill="#3572A5"/>
+<rect x="486.0" y="136" width="215.3" height="6" fill="#dea584"/>
+<rect x="701.3" y="136" width="72.1" height="6" fill="#f1e05a"/>
+<rect x="773.3" y="136" width="66.6" height="6" fill="#DA5B0B"/>
+<rect x="840.0" y="136" width="18.9" height="6" fill="#f34b7d"/>
+<rect x="858.9" y="136" width="17.1" height="6" fill="#b07219"/>
+<circle cx="27.5" cy="152.5" r="3.5" fill="#3572A5"/><text x="35.0" y="156" font-family="ui-monospace,Menlo,monospace" font-size="10" fill="#c9d1d9">Python 51.3%</text>
+<circle cx="116.7" cy="152.5" r="3.5" fill="#dea584"/><text x="124.2" y="156" font-family="ui-monospace,Menlo,monospace" font-size="10" fill="#c9d1d9">Rust 23.9%</text>
+<circle cx="193.7" cy="152.5" r="3.5" fill="#f1e05a"/><text x="201.2" y="156" font-family="ui-monospace,Menlo,monospace" font-size="10" fill="#c9d1d9">JavaScript 8.0%</text>
+<circle cx="301.2" cy="152.5" r="3.5" fill="#DA5B0B"/><text x="308.7" y="156" font-family="ui-monospace,Menlo,monospace" font-size="10" fill="#c9d1d9">Jupyter Notebook 7.4%</text>
+<circle cx="445.3" cy="152.5" r="3.5" fill="#f34b7d"/><text x="452.8" y="156" font-family="ui-monospace,Menlo,monospace" font-size="10" fill="#c9d1d9">C++ 2.1%</text>
+<text x="876" y="156" text-anchor="end" font-family="ui-monospace,Menlo,monospace" font-size="9.5" fill="#8a93a0">synced ~5m &#183; GitHub Actions</text>
 </svg>

@@ -278,6 +278,7 @@ query($login: String!) {
       nodes {
         nameWithOwner
         stargazerCount
+        forkCount
         languages(first: 8, orderBy: {field: SIZE, direction: DESC}) {
           edges { size node { name color } }
         }
@@ -367,6 +368,7 @@ def fetch_stats() -> dict:
         prior = {}
 
     stars = sum(r["stargazerCount"] for r in repos)
+    forks = sum(r["forkCount"] for r in repos)
     # Aggregate language bytes across all owned repos.
     bytes_by_lang: dict[str, int] = {}
     color_by_lang: dict[str, str] = {}
@@ -398,6 +400,7 @@ def fetch_stats() -> dict:
     stats = {
         "name": user.get("name") or USER,
         "stars": stars,
+        "forks": forks,
         "commits": commits,
         "prs": prs,
         "repos": user["repositories"]["totalCount"],
@@ -422,106 +425,114 @@ def _fmt(n: int) -> str:
 
 
 def build_svg(stats: dict) -> str:
-    W, H, PAD = 854, 232, 28
+    W, H, PAD = 900, 168, 24
     cells = [
-        ("stars", "Stars"), ("commits", "Authored commits"),
-        ("prs", "Pull requests"), ("repos", "Owned repos"),
-        ("followers", "Followers"), ("release_downloads", "Release downloads"),
+        ("stars", "Stars"),
+        ("forks", "Forks"),
+        ("commits", "Commits"),
+        ("prs", "PRs"),
+        ("repos", "Repos"),
+        ("followers", "Followers"),
+        ("release_downloads", "Releases"),
     ]
     cell_w = (W - 2 * PAD) / len(cells)
-    num_y, lab_y = 122, 145
-    github_stale = [
-        source for source in stats.get("stale_sources", [])
-        if source.startswith("GitHub")
-    ]
-    sync_label = (
-        f"CACHED FALLBACK · {', '.join(github_stale)}"
-        if github_stale
-        else "LIVE GITHUB STATS · SELF-SYNCED ON GITHUB ACTIONS"
-    )
+    num_y, lab_y = 74, 92
+    stale = stats.get("stale_sources", [])
+    header_right = "CACHED" if stale else "LIVE"
 
     parts: list[str] = []
     parts.append(
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" '
         f'viewBox="0 0 {W} {H}" role="img" aria-label="Live GitHub stats for {_esc(USER)}">'
     )
+    parts.append(f'<rect width="{W}" height="{H}" rx="10" fill="{BG}"/>')
     parts.append(
-        '<defs><pattern id="g" width="34" height="34" patternUnits="userSpaceOnUse">'
-        f'<path d="M 34 0 L 0 0 0 34" fill="none" stroke="{GRID}" stroke-width="1"/>'
-        '</pattern></defs>'
-    )
-    parts.append(f'<rect width="{W}" height="{H}" rx="14" fill="{BG}"/>')
-    parts.append(f'<rect width="{W}" height="{H}" rx="14" fill="url(#g)"/>')
-    parts.append(
-        f'<rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="14" '
+        f'<rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="10" '
         f'fill="none" stroke="{GRID}" stroke-width="1"/>'
     )
-    # Title + animated LIVE indicator (proves it self-updates).
+    # Header.
     parts.append(
-        f'<text x="{PAD}" y="46" font-family="Georgia,serif" font-size="23" '
-        f'font-weight="600" fill="{CREAM}">{_esc(str(stats.get("name") or USER))}</text>'
-        f'<text x="{PAD}" y="67" font-family="ui-monospace,Menlo,monospace" '
-        f'font-size="11.5" fill="{GREY}">{_esc(sync_label)}</text>'
+        f'<text x="{PAD}" y="28" font-family="ui-monospace,Menlo,monospace" '
+        f'font-size="11.5" font-weight="600" fill="{CREAM}">@{_esc(USER)}</text>'
+        f'<text x="{PAD + 98}" y="28" font-family="ui-monospace,Menlo,monospace" '
+        f'font-size="11" fill="{GREY}">&#183; GitHub &amp; Package Stats</text>'
     )
-    dot_x = W - PAD - 52
+    dot_x = W - PAD - (44 if not stale else 62)
     parts.append(
-        f'<circle cx="{dot_x}" cy="42" r="4.5" fill="{TEAL}">'
-        '<animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>'
+        f'<circle cx="{dot_x}" cy="24" r="3.5" fill="{TEAL}">'
+        '<animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>'
         '</circle>'
-        f'<circle cx="{dot_x}" cy="42" r="4.5" fill="none" stroke="{TEAL}" stroke-width="1.4">'
-        '<animate attributeName="r" values="4.5;11" dur="1.6s" repeatCount="indefinite"/>'
-        '<animate attributeName="opacity" values="0.6;0" dur="1.6s" repeatCount="indefinite"/>'
-        '</circle>'
-        f'<text x="{W-PAD}" y="46" text-anchor="end" font-family="ui-monospace,Menlo,monospace" '
-        f'font-size="12" font-weight="600" fill="{TEAL}">LIVE</text>'
+        f'<text x="{W-PAD}" y="28" text-anchor="end" font-family="ui-monospace,Menlo,monospace" '
+        f'font-size="10.5" font-weight="600" fill="{TEAL}">{header_right}</text>'
     )
-    # Stat cells.
+    parts.append(f'<line x1="{PAD}" y1="40" x2="{W-PAD}" y2="40" stroke="{GRID}" stroke-width="1"/>')
+
+    # GitHub metric cells.
     for i, (key, label) in enumerate(cells):
         cx = PAD + cell_w * (i + 0.5)
         parts.append(
             f'<text x="{cx:.1f}" y="{num_y}" text-anchor="middle" '
-            f'font-family="Georgia,serif" font-size="32" font-weight="700" '
+            f'font-family="ui-sans-serif,system-ui,-apple-system,sans-serif" font-size="22" font-weight="700" '
             f'fill="{TEAL}">{_fmt(int(stats.get(key, 0)))}</text>'
             f'<text x="{cx:.1f}" y="{lab_y}" text-anchor="middle" '
-            f'font-family="ui-monospace,Menlo,monospace" font-size="11.5" '
+            f'font-family="ui-monospace,Menlo,monospace" font-size="10.5" '
             f'fill="{GREY}">{_esc(label)}</text>'
         )
         if i:
             sep_x = PAD + cell_w * i
             parts.append(
-                f'<line x1="{sep_x:.1f}" y1="100" x2="{sep_x:.1f}" y2="150" '
+                f'<line x1="{sep_x:.1f}" y1="52" x2="{sep_x:.1f}" y2="96" '
                 f'stroke="{GRID}" stroke-width="1"/>'
             )
+
+    parts.append(f'<line x1="{PAD}" y1="106" x2="{W-PAD}" y2="106" stroke="{GRID}" stroke-width="1"/>')
+
+    # Distribution reach strip.
+    pypi_all = _fmt(int(stats.get("pypi_all", 0)))
+    pypi_pkgs = int(stats.get("pypi_packages", 0))
+    comfy_dl = _fmt(int(stats.get("comfy_downloads", 0)))
+    comfy_nodes = int(stats.get("comfy_nodes", 0))
+    hf_all = _fmt(int(stats.get("huggingface_all", 0)))
+    hf_30d = _fmt(int(stats.get("huggingface_30d", 0)))
+    zenodo_dl = _fmt(int(stats.get("zenodo_downloads", 0)))
+    mcp_dirs = int(stats.get("mcp_listings", 0))
+    parts.append(
+        f'<text x="{PAD}" y="124" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="{GREY}">'
+        f'PyPI <tspan fill="{CREAM}" font-weight="600">{pypi_all}</tspan> ({pypi_pkgs} pkgs)'
+        f'  &#183;  Comfy <tspan fill="{CREAM}" font-weight="600">{comfy_dl}</tspan> ({comfy_nodes} nodes)'
+        f'  &#183;  HF <tspan fill="{CREAM}" font-weight="600">{hf_all}</tspan> ({hf_30d}/30d)'
+        f'  &#183;  Zenodo <tspan fill="{CREAM}" font-weight="600">{zenodo_dl}</tspan>'
+        f'  &#183;  MCP <tspan fill="{CREAM}" font-weight="600">{mcp_dirs}</tspan> dirs'
+        '</text>'
+    )
+
     # Language bar.
     langs = stats.get("languages") or []
-    bar_x, bar_y, bar_w, bar_h = PAD, 172, W - 2 * PAD, 9
-    parts.append(f'<rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="4.5" fill="{GRID}"/>')
+    bar_x, bar_y, bar_w, bar_h = PAD, 136, W - 2 * PAD, 6
+    parts.append(f'<rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="3" fill="{GRID}"/>')
     x = float(bar_x)
     total_pct = sum(l["pct"] for l in langs) or 100
-    for j, lang in enumerate(langs):
+    for lang in langs:
         seg = bar_w * lang["pct"] / total_pct
-        rx_l = 4.5 if j == 0 else 0
-        rx_r = 4.5 if j == len(langs) - 1 else 0
-        # simple rect; rounded ends approximated by the underlying rounded track
         parts.append(
             f'<rect x="{x:.1f}" y="{bar_y}" width="{max(seg,0):.1f}" height="{bar_h}" '
             f'fill="{lang["color"]}"/>'
         )
         x += seg
+
     # Legend.
-    lx, ly = PAD, 200
+    lx, ly = PAD, 156
     for lang in langs[:5]:
         parts.append(
-            f'<circle cx="{lx+4:.1f}" cy="{ly-4}" r="4" fill="{lang["color"]}"/>'
-            f'<text x="{lx+13:.1f}" y="{ly}" font-family="ui-monospace,Menlo,monospace" '
-            f'font-size="11" fill="{TEXT}">{_esc(lang["name"])} {lang["pct"]}%</text>'
+            f'<circle cx="{lx+3.5:.1f}" cy="{ly-3.5}" r="3.5" fill="{lang["color"]}"/>'
+            f'<text x="{lx+11:.1f}" y="{ly}" font-family="ui-monospace,Menlo,monospace" '
+            f'font-size="10" fill="{TEXT}">{_esc(lang["name"])} {lang["pct"]}%</text>'
         )
-        lx += 18 + (len(lang["name"]) + len(str(lang["pct"])) + 2) * 6.6
-    # Footer cadence note.
+        lx += 16 + (len(lang["name"]) + len(str(lang["pct"])) + 2) * 6.1
     parts.append(
-        f'<text x="{W-PAD}" y="{H-12}" text-anchor="end" '
-        f'font-family="ui-monospace,Menlo,monospace" font-size="10" fill="{GREY}">'
-        f'auto-synced every ~5 min &#183; GitHub Actions</text>'
+        f'<text x="{W-PAD}" y="{ly}" text-anchor="end" '
+        f'font-family="ui-monospace,Menlo,monospace" font-size="9.5" fill="{GREY}">'
+        'synced ~5m &#183; GitHub Actions</text>'
     )
     parts.append("</svg>")
     return "\n".join(parts) + "\n"
@@ -623,7 +634,8 @@ def main() -> int:
     SVG_PATH.write_text(build_svg(stats), encoding="utf-8")
     REACH_PATH.write_text(build_reach_svg(stats), encoding="utf-8")
     print(
-        f"stats: {stats['stars']} stars, {stats.get('pypi_all', 0):,} PyPI all-time, "
+        f"stats: {stats['stars']} stars, {stats.get('forks', 0)} forks, "
+        f"{stats.get('pypi_all', 0):,} PyPI all-time, "
         f"{stats.get('huggingface_all', 0):,} HF all-time, "
         f"{stats.get('comfy_downloads', 0):,} Comfy downloads, "
         f"{stats['commits']} commits, {stats['prs']} PRs, {stats['repos']} repos, "
