@@ -1,7 +1,7 @@
 {
-  "comfy_downloads": 7636,
+  "comfy_downloads": 7637,
   "comfy_nodes": 3,
-  "commits": 4162,
+  "commits": 4163,
   "followers": 8,
   "forks": 13,
   "huggingface_30d": 444,
@@ -42,25 +42,24 @@
   "mcp_listings": 3,
   "name": "Krishi Attri",
   "prs": 169,
-  "pypi_all": 38861,
+  "pypi_all": 39024,
   "pypi_packages": 8,
   "pypi_projects": {
-    "actionshift": 2034,
-    "aura-splat": 1652,
-    "certflow": 3343,
-    "hicache-pp": 9451,
-    "mathlas-mcp": 10344,
-    "splatreg": 8043,
-    "stepback": 2648,
-    "toothprint": 1346
+    "actionshift": 2040,
+    "aura-splat": 1666,
+    "certflow": 3359,
+    "hicache-pp": 9477,
+    "mathlas-mcp": 10397,
+    "splatreg": 8066,
+    "stepback": 2669,
+    "toothprint": 1350
   },
-  "release_downloads": 1703,
+  "release_downloads": 1706,
   "repos": 42,
   "stale_sources": [
-    "MCP",
-    "PyPI"
+    "MCP"
   ],
   "stars": 121,
   "zenodo_downloads": 144,
-  "zenodo_views": 1081
+  "zenodo_views": 1082
 }
