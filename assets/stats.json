@@ -1,11 +1,11 @@
 {
-  "comfy_downloads": 7664,
+  "comfy_downloads": 7666,
   "comfy_nodes": 3,
-  "commits": 4181,
+  "commits": 4182,
   "followers": 8,
-  "forks": 13,
-  "huggingface_30d": 266,
-  "huggingface_all": 1354,
+  "forks": 14,
+  "huggingface_30d": 259,
+  "huggingface_all": 1357,
   "huggingface_assets": 4,
   "languages": [
     {
@@ -54,7 +54,7 @@
     "stepback": 2713,
     "toothprint": 1376
   },
-  "release_downloads": 1745,
+  "release_downloads": 1753,
   "repos": 42,
   "stale_sources": [
     "MCP",
