@@ -1,7 +1,7 @@
 {
-  "comfy_downloads": 7668,
+  "comfy_downloads": 7669,
   "comfy_nodes": 3,
-  "commits": 4184,
+  "commits": 4187,
   "followers": 8,
   "forks": 14,
   "huggingface_30d": 259,
@@ -11,22 +11,22 @@
     {
       "color": "#3572A5",
       "name": "Python",
-      "pct": 48.1
+      "pct": 47.2
     },
     {
       "color": "#dea584",
       "name": "Rust",
-      "pct": 28.4
+      "pct": 29.7
     },
     {
       "color": "#f1e05a",
       "name": "JavaScript",
-      "pct": 7.5
+      "pct": 7.4
     },
     {
       "color": "#DA5B0B",
       "name": "Jupyter Notebook",
-      "pct": 6.9
+      "pct": 6.8
     },
     {
       "color": "#f34b7d",
@@ -36,25 +36,25 @@
     {
       "color": "#b07219",
       "name": "Java",
-      "pct": 1.8
+      "pct": 1.7
     }
   ],
   "mcp_listings": 3,
   "name": "Krishi Attri",
   "prs": 169,
-  "pypi_all": 39362,
+  "pypi_all": 39434,
   "pypi_packages": 8,
   "pypi_projects": {
-    "actionshift": 2068,
-    "aura-splat": 1683,
-    "certflow": 3377,
-    "hicache-pp": 9521,
-    "mathlas-mcp": 10479,
-    "splatreg": 8145,
-    "stepback": 2713,
-    "toothprint": 1376
+    "actionshift": 2078,
+    "aura-splat": 1689,
+    "certflow": 3382,
+    "hicache-pp": 9531,
+    "mathlas-mcp": 10502,
+    "splatreg": 8155,
+    "stepback": 2714,
+    "toothprint": 1383
   },
-  "release_downloads": 1753,
+  "release_downloads": 1781,
   "repos": 42,
   "stale_sources": [
     "MCP"
