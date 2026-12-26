@@ -1,7 +1,7 @@
 {
-  "comfy_downloads": 7706,
+  "comfy_downloads": 7707,
   "comfy_nodes": 3,
-  "commits": 4217,
+  "commits": 4234,
   "followers": 8,
   "forks": 15,
   "huggingface_30d": 293,
@@ -11,12 +11,12 @@
     {
       "color": "#3572A5",
       "name": "Python",
-      "pct": 47.0
+      "pct": 46.9
     },
     {
       "color": "#dea584",
       "name": "Rust",
-      "pct": 30.1
+      "pct": 30.2
     },
     {
       "color": "#f1e05a",
@@ -41,7 +41,7 @@
   ],
   "mcp_listings": 3,
   "name": "Krishi Attri",
-  "prs": 186,
+  "prs": 191,
   "pypi_all": 39781,
   "pypi_packages": 8,
   "pypi_projects": {
@@ -54,8 +54,8 @@
     "stepback": 2741,
     "toothprint": 1405
   },
-  "release_downloads": 1856,
-  "repos": 42,
+  "release_downloads": 1907,
+  "repos": 44,
   "stale_sources": [
     "MCP"
   ],
