@@ -1,7 +1,7 @@
 {
-  "comfy_downloads": 7728,
+  "comfy_downloads": 7729,
   "comfy_nodes": 3,
-  "commits": 4262,
+  "commits": 4263,
   "followers": 8,
   "forks": 15,
   "huggingface_30d": 294,
@@ -54,7 +54,7 @@
     "stepback": 2746,
     "toothprint": 1408
   },
-  "release_downloads": 1968,
+  "release_downloads": 2003,
   "repos": 45,
   "stale_sources": [
     "MCP"
