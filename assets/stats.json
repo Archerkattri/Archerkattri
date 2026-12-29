@@ -1,7 +1,7 @@
 {
-  "comfy_downloads": 7732,
+  "comfy_downloads": 7733,
   "comfy_nodes": 3,
-  "commits": 4265,
+  "commits": 4275,
   "followers": 8,
   "forks": 15,
   "huggingface_30d": 300,
@@ -11,22 +11,22 @@
     {
       "color": "#3572A5",
       "name": "Python",
-      "pct": 46.9
+      "pct": 46.3
     },
     {
       "color": "#dea584",
       "name": "Rust",
-      "pct": 30.3
+      "pct": 30.6
     },
     {
       "color": "#f1e05a",
       "name": "JavaScript",
-      "pct": 7.3
+      "pct": 7.2
     },
     {
       "color": "#DA5B0B",
       "name": "Jupyter Notebook",
-      "pct": 6.7
+      "pct": 6.6
     },
     {
       "color": "#f34b7d",
@@ -54,13 +54,12 @@
     "stepback": 2751,
     "toothprint": 1410
   },
-  "release_downloads": 2018,
+  "release_downloads": 2142,
   "repos": 45,
   "stale_sources": [
-    "MCP",
-    "Zenodo"
+    "MCP"
   ],
-  "stars": 127,
+  "stars": 128,
   "zenodo_downloads": 154,
-  "zenodo_views": 1110
+  "zenodo_views": 1111
 }
