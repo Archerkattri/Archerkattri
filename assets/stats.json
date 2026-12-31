@@ -1,7 +1,7 @@
 {
-  "comfy_downloads": 7747,
+  "comfy_downloads": 7749,
   "comfy_nodes": 3,
-  "commits": 4286,
+  "commits": 4288,
   "followers": 8,
   "forks": 15,
   "huggingface_30d": 313,
@@ -11,12 +11,12 @@
     {
       "color": "#3572A5",
       "name": "Python",
-      "pct": 45.2
+      "pct": 45.1
     },
     {
       "color": "#dea584",
       "name": "Rust",
-      "pct": 30.6
+      "pct": 30.7
     },
     {
       "color": "#f1e05a",
@@ -54,12 +54,12 @@
     "stepback": 2764,
     "toothprint": 1416
   },
-  "release_downloads": 2264,
+  "release_downloads": 2283,
   "repos": 45,
   "stale_sources": [
     "MCP"
   ],
   "stars": 128,
   "zenodo_downloads": 156,
-  "zenodo_views": 1112
+  "zenodo_views": 1114
 }
