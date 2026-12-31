@@ -1,7 +1,7 @@
 {
-  "comfy_downloads": 7750,
+  "comfy_downloads": 7753,
   "comfy_nodes": 3,
-  "commits": 4290,
+  "commits": 4296,
   "followers": 8,
   "forks": 15,
   "huggingface_30d": 313,
@@ -11,17 +11,17 @@
     {
       "color": "#3572A5",
       "name": "Python",
-      "pct": 45.1
+      "pct": 44.9
     },
     {
       "color": "#dea584",
       "name": "Rust",
-      "pct": 30.7
+      "pct": 30.8
     },
     {
       "color": "#f1e05a",
       "name": "JavaScript",
-      "pct": 7.0
+      "pct": 6.9
     },
     {
       "color": "#DA5B0B",
@@ -31,7 +31,7 @@
     {
       "color": "#f34b7d",
       "name": "C++",
-      "pct": 1.9
+      "pct": 1.8
     },
     {
       "color": "#1da6e0",
@@ -54,12 +54,12 @@
     "stepback": 2770,
     "toothprint": 1422
   },
-  "release_downloads": 2295,
+  "release_downloads": 2309,
   "repos": 45,
   "stale_sources": [
     "MCP"
   ],
   "stars": 128,
   "zenodo_downloads": 156,
-  "zenodo_views": 1115
+  "zenodo_views": 1117
 }
