@@ -1,11 +1,11 @@
 {
-  "comfy_downloads": 7756,
+  "comfy_downloads": 7764,
   "comfy_nodes": 3,
-  "commits": 4306,
+  "commits": 4311,
   "followers": 8,
   "forks": 15,
-  "huggingface_30d": 328,
-  "huggingface_all": 1520,
+  "huggingface_30d": 343,
+  "huggingface_all": 1540,
   "huggingface_assets": 4,
   "languages": [
     {
@@ -54,12 +54,12 @@
     "stepback": 2776,
     "toothprint": 1430
   },
-  "release_downloads": 2457,
+  "release_downloads": 2564,
   "repos": 45,
   "stale_sources": [
     "MCP"
   ],
-  "stars": 129,
+  "stars": 130,
   "zenodo_downloads": 156,
   "zenodo_views": 1145
 }
