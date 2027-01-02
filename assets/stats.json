@@ -1,7 +1,7 @@
 {
-  "comfy_downloads": 7764,
+  "comfy_downloads": 7771,
   "comfy_nodes": 3,
-  "commits": 4311,
+  "commits": 4324,
   "followers": 8,
   "forks": 15,
   "huggingface_30d": 343,
@@ -54,12 +54,12 @@
     "stepback": 2776,
     "toothprint": 1430
   },
-  "release_downloads": 2564,
+  "release_downloads": 2724,
   "repos": 45,
   "stale_sources": [
     "MCP"
   ],
   "stars": 130,
   "zenodo_downloads": 156,
-  "zenodo_views": 1145
+  "zenodo_views": 1146
 }
